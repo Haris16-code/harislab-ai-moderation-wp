@@ -1,0 +1,50 @@
+name: Build & Draft WordPress Plugin Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-draft-release:
+    runs-on: ubuntu-latest
+    env:
+      PLUGIN_SLUG: harislab-ai-moderation
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Stage clean WordPress plugin directory
+        run: |
+          mkdir -p "build/${PLUGIN_SLUG}"
+          rsync -av --progress ./ "build/${PLUGIN_SLUG}/" \
+            --exclude ".git" \
+            --exclude ".github" \
+            --exclude ".gitignore" \
+            --exclude ".gitattributes" \
+            --exclude ".editorconfig" \
+            --exclude "docs" \
+            --exclude "tests" \
+            --exclude "node_modules" \
+            --exclude "README.md" \
+            --exclude "build" \
+            --exclude "*.zip"
+
+      - name: Package WordPress plugin ZIP
+        run: |
+          cd build
+          zip -r "../${PLUGIN_SLUG}.zip" "${PLUGIN_SLUG}/"
+          cd ..
+          unzip -l "${PLUGIN_SLUG}.zip"
+
+      - name: Create Draft GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          draft: true
+          generate_release_notes: true
+          files: ${{ env.PLUGIN_SLUG }}.zip
