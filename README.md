@@ -6,7 +6,9 @@ Powered by [HarisLab Connect](https://connect.harislab.tech/) (`harislab-moderat
 
 > **Claim 2,500 Free Credits Each Month**
 > Start moderating for free with **2,500 monthly request credits** on the HarisLab Connect Starter plan, with no credit card required.
-> [Get Your Free API Key →](https://connect.harislab.tech/auth/register?product=moderation) · [Download Plugin (.zip) →](https://github.com/YOUR_USERNAME/harislab-ai-moderation/releases/latest)
+> [Get Your Free API Key →](https://connect.harislab.tech/auth/register?product=moderation)
+
+### [Download WordPress Plugin (.zip) →](https://github.com/Haris16-code/harislab-ai-moderation/releases/latest)
 
 ---
 
