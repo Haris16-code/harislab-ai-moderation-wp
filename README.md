@@ -95,7 +95,7 @@ Every comment, post, and image is evaluated across standardized safety classes:
 
 ## Installation & Quick Start
 
-1. [Download the latest plugin `.zip`](https://github.com/YOUR_USERNAME/harislab-ai-moderation/releases/latest) (or upload the `harislab-ai-moderation` folder to `/wp-content/plugins/`).
+1. [Download the latest plugin `.zip`](https://github.com/Haris16-code/harislab-ai-moderation/releases/latest) (or upload the `harislab-ai-moderation` folder to `/wp-content/plugins/`).
 2. In WordPress Admin, go to **Plugins → Add New → Upload Plugin**, upload the `.zip`, and click **Activate**.
 3. Open **HarisLab AI → API Setup** in the WordPress Admin sidebar:
    - **Step 1**: Register or log in at [connect.harislab.tech/auth/register?product=moderation](https://connect.harislab.tech/auth/register?product=moderation) to claim **2,500 free credits/month**.
