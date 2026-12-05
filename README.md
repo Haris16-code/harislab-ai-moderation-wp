@@ -8,7 +8,7 @@ Powered by [HarisLab Connect](https://connect.harislab.tech/) (`harislab-moderat
 > Start moderating for free with **2,500 monthly request credits** on the HarisLab Connect Starter plan, with no credit card required.
 > [Get Your Free API Key →](https://connect.harislab.tech/auth/register?product=moderation)
 
-### [Download WordPress Plugin (.zip) →](https://github.com/Haris16-code/harislab-ai-moderation/releases/latest)
+### [Download WordPress Plugin (.zip) →](https://github.com/Haris16-code/harislab-ai-moderation-wp/releases)
 
 ---
 
@@ -95,7 +95,7 @@ Every comment, post, and image is evaluated across standardized safety classes:
 
 ## Installation & Quick Start
 
-1. [Download the latest plugin `.zip`](https://github.com/Haris16-code/harislab-ai-moderation/releases/latest) (or upload the `harislab-ai-moderation` folder to `/wp-content/plugins/`).
+1. [Download the latest plugin `.zip`](https://github.com/Haris16-code/harislab-ai-moderation-wp/releases) (or upload the `harislab-ai-moderation` folder to `/wp-content/plugins/`).
 2. In WordPress Admin, go to **Plugins → Add New → Upload Plugin**, upload the `.zip`, and click **Activate**.
 3. Open **HarisLab AI → API Setup** in the WordPress Admin sidebar:
    - **Step 1**: Register or log in at [connect.harislab.tech/auth/register?product=moderation](https://connect.harislab.tech/auth/register?product=moderation) to claim **2,500 free credits/month**.
