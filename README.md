@@ -10,6 +10,19 @@ Powered by [HarisLab Connect](https://connect.harislab.tech/) (`harislab-moderat
 
 ---
 
+## Why HarisLab AI Moderation?
+
+* **Real-Time Low-Latency Inference**
+  Built on an optimized inference pipeline that evaluates comments, posts, and images in milliseconds, preventing checkout, form, or comment submission delays on high-traffic WordPress sites.
+
+* **Predictable, Cost-Effective Scaling**
+  Start free with 2,500 monthly moderation credits and upgrade to fixed, transparent tiers as your community grows, eliminating the unpredictable per-token surcharges of general-purpose LLM APIs.
+
+* **High-Precision Context Detection**
+  Purpose-trained across 100+ languages to catch NSFW and sexual content, violence and gore, weapons and drugs, hate and harassment, self-harm, threats, extortion, and illegal activity, while avoiding false positives on legitimate technical or community discussions.
+
+---
+
 ## Key Features & AI Capabilities
 
 ### 7-Class Deterministic Safety Classification
